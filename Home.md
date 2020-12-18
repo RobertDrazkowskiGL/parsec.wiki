@@ -9,8 +9,8 @@
 Please look [here](https://parallaxsecond.github.io/parsec-book/parsec_client/operations/service_api_coverage.html) to check service API coverage by already existing providers.
 
 Please find below table with service API coverage for `cryptptoauthlib-provider`.<br>
-**Integration status** means operation's implementation is publicly available on github.<br>
-**Merge status** means means operation's implementation is merged upstream.
+**Integration status** is about an operation's implementation public availability on github.<br>
+**Merge status** is about an operation's implementation being merged upstream.
 | Operation |Integration<br>status|Merge<br>status| Comments |
 |---|:---:|:---:|---|
 |PsaImportKey|:black_square_button:|:black_square_button:||
