@@ -1,14 +1,11 @@
-[Parsec](https://github.com/parallaxsecond/parsec) integration with [Microchip CryptoAuthentication Library](https://github.com/MicrochipTech/cryptoauthlib)
-
-## Progress tracking
-### Pull requests
+## Pull requests
 | Title and link | Status |
 |---|---|
 |[Add new parsec provider using ATECCx08<br> cryptochip via CryptoAuthentication Library](https://github.com/parallaxsecond/parsec/pull/303)|Waiting for feedback from community.<br>A process of submitting new parsec service<br>providers is being discussed.|
-### Parsec Operations Coverage
+## Parsec Operations Coverage
 Please look [here](https://parallaxsecond.github.io/parsec-book/parsec_client/operations/service_api_coverage.html) to check service API coverage by already existing providers.
 
-Please find below table with service API coverage for `cryptptoauthlib-provider`.<br>
+Please find below table with service API coverage for `cryptoauthlib-provider`.<br>
 **Integration status** is about an operation's implementation public availability on github.<br>
 **Merge status** is about an operation's implementation being merged upstream.
 | Operation |Integration<br>status|Merge<br>status| Comments |
