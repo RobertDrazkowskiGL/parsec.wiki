@@ -1,7 +1,7 @@
 ## Pull requests
 | Title and link | Status |
 |---|---|
-|[Add new parsec provider using ATECCx08<br> cryptochip via CryptoAuthentication Library](https://github.com/parallaxsecond/parsec/pull/303)|Waiting for feedback from community.<br>A process of submitting new parsec service<br>providers is being discussed.|
+|[Add new parsec provider using ATECCx08<br> cryptochip via CryptoAuthentication Library](https://github.com/parallaxsecond/parsec/pull/303)|**18-Dec-2020** Waiting for feedback from community.<br>A process of submitting new parsec service<br>providers is being discussed.<br>**04-Jan-2021** A newer version has just been pushed<br> addressing (hopefully) all raised issues|
 ## Parsec Operations Coverage
 Please look [here](https://parallaxsecond.github.io/parsec-book/parsec_client/operations/service_api_coverage.html) to check service API coverage by already existing providers.
 
@@ -15,7 +15,7 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaDestroyKey|:black_square_button:|:black_square_button:||
 |PsaExportKey|:black_square_button:|:black_square_button:||
 |PsaExportPublicKey|:black_square_button:|:black_square_button:||
-|PsaHashCompute|:black_square_button:|:black_square_button:|Only SHA256 is supported by CryptoAuthLib|
+|PsaHashCompute|✅|:black_square_button:|Only SHA256 is supported by CryptoAuthLib.<br>Can be found on pull-request-2 branch.|
 |PsaHashCompare|:black_square_button:|:black_square_button:||
 |PsaMacCompute|:black_square_button:|:black_square_button:||
 |PsaMacVerify|:black_square_button:|:black_square_button:||
@@ -35,4 +35,4 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 Legend<br>
 &ensp;:black_square_button: Not implemented, but it is planned to be implemented.<br>
 &ensp;:x: Will not be implemented, see comment column with "why not" explanation<br>
-&ensp;✅ Implemented, if there are restrictions, see comment column.<br>
+&ensp;✅ Implemented; if there are restrictions, see comment column.<br>
