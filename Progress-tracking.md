@@ -16,8 +16,8 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaDestroyKey|🚧|:black_square_button:||
 |PsaExportKey|🚧|:black_square_button:||
 |PsaExportPublicKey|🚧|:black_square_button:||
-|PsaHashCompute|✅|:black_square_button:|Only SHA256 is supported by CryptoAuthLib.<br>Pull request submitted (#317)|
-|PsaHashCompare|✅|:black_square_button:||
+|PsaHashCompute|✅|:black_square_button:|**Only SHA256 is supported by CryptoAuthLib.**<br>Pull request submitted (#317)|
+|PsaHashCompare|✅|:black_square_button:|See PsaHashCompute for limitations.|
 |PsaMacCompute|:black_square_button:|:black_square_button:||
 |PsaMacVerify|:black_square_button:|:black_square_button:||
 |PsaCipherEncrypt|:black_square_button:|:black_square_button:||
