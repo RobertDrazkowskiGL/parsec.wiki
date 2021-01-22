@@ -2,7 +2,7 @@
 | Title and link | Status |
 |---|---|
 |[Add new parsec provider using ATECCx08 cryptochip via CryptoAuthentication Library](https://github.com/parallaxsecond/parsec/pull/303)|**18-Dec-2020** Waiting for feedback from community. A process of submitting new parsec service providers is being discussed.<br>**04-Jan-2021** A newer version has just been pushed addressing (hopefully) all raised issues<br>**11-Jan-2021** Merged usptream|
-|[Add support for PsaHashCompute to CryptoAuthLib provider.](https://github.com/parallaxsecond/parsec/pull/317)|**14-Jan-2021** Pull request submitted. Some comments were raised and are being addressed. A new version comes soon.|
+|[Add support for PsaHashCompute to CryptoAuthLib provider.](https://github.com/parallaxsecond/parsec/pull/317)|**14-Jan-2021** Pull request submitted. Some comments were raised and are being addressed. A new version comes soon.<br>**21-Jan-2021** Pull request merged upstream.|
 ## Parsec Operations Coverage
 Please look [here](https://parallaxsecond.github.io/parsec-book/parsec_client/operations/service_api_coverage.html) to check service API coverage by already existing providers.
 
@@ -16,7 +16,7 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaDestroyKey|🚧|:black_square_button:||
 |PsaExportKey|🚧|:black_square_button:||
 |PsaExportPublicKey|🚧|:black_square_button:||
-|PsaHashCompute|✅|:black_square_button:|**Only SHA256 is supported by CryptoAuthLib.**<br>Pull request submitted (#317)|
+|PsaHashCompute|✅|✅|**Only SHA256 is supported by CryptoAuthLib.**|
 |PsaHashCompare|✅|:black_square_button:|See PsaHashCompute for limitations.|
 |PsaMacCompute|:black_square_button:|:black_square_button:||
 |PsaMacVerify|:black_square_button:|:black_square_button:||
