@@ -1,8 +1,9 @@
 Please look [here](https://parallaxsecond.github.io/parsec-book/parsec_client/operations/service_api_coverage.html) to check service API coverage by already existing providers.
 
 Please find below table with service API coverage for `cryptoauthlib-provider`.<br>
-**Development status** is about an operation's implementation being in progress or done.<br>
-**Merge status** is about an operation's implementation being merged upstream.
+**Planned** is about an operation being considered part of upcoming release (see also [here](https://github.com/RobertDrazkowskiGL/parsec/wiki/CryptoAuthLib-provider-for-Parsec-release-plan))<br>
+**In development** is about an operation's implementation being in progress or done.<br>
+**Merged** is about an operation's implementation being merged upstream.
 | Operation |Planned|In development|Merged| Comments |
 |---|:---:|:---:|:---:|---|
 |PsaImportKey|🚧|:black_square_button:|:black_square_button:||
@@ -22,7 +23,7 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaVerifyMessage|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaSignHash|🚧|:black_square_button:|:black_square_button:||
 |PsaVerifyHash|🚧|:black_square_button:|:black_square_button:||
-|PsaAsymmetricEncrypt|🚧|:black_square_button:|:black_square_button:|At the moment Parsec seems to support RSA only for asymmetric encryption, while CryptoAuthLLib supports only ECC. It must be clarified.|
+|PsaAsymmetricEncrypt|🚧|:black_square_button:|:black_square_button:|At the moment Parsec seems to support asymmetric encryption with RSA algorithm only, while ATECC supports an asymmetric encryption only with ECC, and only internally, there is no "atcab_" call that could be used for this. Further clarifications are needed.|
 |PsaAsymmetricDecrypt|🚧|:black_square_button:|:black_square_button:|See PsaAsymmetricEncrypt for limitations.|
 |PsaRawKeyAgreement|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaGenerateRandom|✅|✅|✅||
