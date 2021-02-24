@@ -1,4 +1,4 @@
 | Release | Contents | Release date | Comments |
 |:---:|:---|:---:|:---|
 |0.1.0|Basic infrastructure.<br>Implemented operations:<br>_PsaGenerateRandom_<br>_PsaHashCompute_<br>_PsaHashCompare_|10.02.2021||
-|0.2.0|Key management infrastructure.<br>Implemented operations:<br>_PsaGenerateKey_<br>_PsaDestroyKey_<br>_PsaImportKey_<br>_PsaExportKey_<br>_PsaExportPublicKey_<br>_PsaSignHash_<br>_PsaVerifyHash_<br>_PsaAeadEncrypt_<br>_PsaAeadDecrypt_||CryptoAuth Library does not support _PsaAsymmetricEncrypt_ or _PsaAsymmetricDecrypt_. Suggestion: use _PsaAeadEncrypt_and_PsaAeadDecrypt_ instead, even though these are symmetric keys|
+|0.2.0|Key management infrastructure.<br>Implemented operations:<br>_PsaGenerateKey_<br>_PsaDestroyKey_<br>_PsaImportKey_<br>_PsaExportKey_<br>_PsaExportPublicKey_<br>_PsaSignHash_<br>_PsaVerifyHash_<br>_PsaCipherEncrypt_<br>_PsaCipherDecrypt_||CryptoAuth Library does not support _PsaAsymmetricEncrypt_ or _PsaAsymmetricDecrypt_. Suggestion: _PsaCipherEncrypt_ and _PsaCipherDecrypt_ will be implemented instead, even though these are symmetric algorithms|
