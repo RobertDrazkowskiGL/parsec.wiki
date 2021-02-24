@@ -15,10 +15,10 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaHashCompare|✅|✅|✅|See PsaHashCompute for limitations.<br>Submitted in pull request #333|
 |PsaMacCompute|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaMacVerify|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaCipherEncrypt|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaCipherDecrypt|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaAeadEncrypt|🚧|:black_square_button:|:black_square_button:||
-|PsaAeadDecrypt|🚧|:black_square_button:|:black_square_button:||
+|PsaCipherEncrypt|🚧|:black_square_button:|:black_square_button:||
+|PsaCipherDecrypt|🚧|:black_square_button:|:black_square_button:||
+|PsaAeadEncrypt|:black_square_button:|:black_square_button:|:black_square_button:||
+|PsaAeadDecrypt|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaSignMessage|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaVerifyMessage|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaSignHash|🚧|:black_square_button:|:black_square_button:||
