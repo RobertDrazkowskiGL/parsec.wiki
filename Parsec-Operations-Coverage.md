@@ -17,14 +17,14 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaMacVerify|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaCipherEncrypt|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaCipherDecrypt|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaAeadEncrypt|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaAeadDecrypt|:black_square_button:|:black_square_button:|:black_square_button:||
+|PsaAeadEncrypt|🚧|:black_square_button:|:black_square_button:||
+|PsaAeadDecrypt|🚧|:black_square_button:|:black_square_button:||
 |PsaSignMessage|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaVerifyMessage|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaSignHash|🚧|:black_square_button:|:black_square_button:||
 |PsaVerifyHash|🚧|:black_square_button:|:black_square_button:||
-|PsaAsymmetricEncrypt|🚧|:black_square_button:|:black_square_button:|At the moment Parsec seems to support asymmetric encryption with RSA algorithm only, while ATECC supports an asymmetric encryption only with ECC, and only internally, there is no "atcab_" call that could be used for this. Further clarifications are needed.|
-|PsaAsymmetricDecrypt|🚧|:black_square_button:|:black_square_button:|See PsaAsymmetricEncrypt for limitations.|
+|PsaAsymmetricEncrypt|:x:|:x:|:x:|There is no support for asymmetric encryption or decryption in ATECC cryptochip. Asymmetric algorithm (ECC only) can be used for anything else (signing, verifying or key agreement), just not for encryption|
+|PsaAsymmetricDecrypt|:x:|:x:|:x:|See PsaAsymmetricEncrypt for limitations.|
 |PsaRawKeyAgreement|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaGenerateRandom|✅|✅|✅||
 
