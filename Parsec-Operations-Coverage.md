@@ -1,7 +1,7 @@
 Please look [here](https://parallaxsecond.github.io/parsec-book/parsec_client/operations/service_api_coverage.html) to check service API coverage by already existing providers.
 
 Please find below table with service API coverage for `cryptoauthlib-provider`.<br>
-**Planned** is about an operation being considered part of upcoming release (see also [here](https://github.com/RobertDrazkowskiGL/parsec/wiki/CryptoAuthLib-provider-for-Parsec-release-plan))<br>
+**Planned** is about an operation being considered part of upcoming release (see also [release plan](https://github.com/RobertDrazkowskiGL/parsec/wiki/Release-Plan-of-Parsec-CryptoAuthLib-provider))<br>
 **In development** is about an operation's implementation being in progress or done.<br>
 **Merged** is about an operation's implementation being merged upstream.
 | Operation |Planned|In development|Merged| Comments |
@@ -9,10 +9,10 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaImportKey|🚧|:black_square_button:|:black_square_button:||
 |PsaGenerateKey|✅|🚧|:black_square_button:|The number of keys is limited by hardware: at most 16 (less in practice).|
 |PsaDestroyKey|✅|🚧|:black_square_button:||
-|PsaExportKey|🚧|:black_square_button:|:black_square_button:||
+|PsaExportKey|🚧|:black_square_button:|:black_square_button:|It is not possible to export a private asymmetric (ECC) key. A symmetric key can be exported.|
 |PsaExportPublicKey|🚧|:black_square_button:|:black_square_button:||
 |PsaHashCompute|✅|✅|✅|**Only SHA256 is supported by CryptoAuthLib.**|
-|PsaHashCompare|✅|✅|✅|See PsaHashCompute for limitations.<br>Submitted in pull request #333|
+|PsaHashCompare|✅|✅|✅|See PsaHashCompute for limitations.|
 |PsaMacCompute|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaMacVerify|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaCipherEncrypt|🚧|:black_square_button:|:black_square_button:||
