@@ -4,3 +4,4 @@
 |[Add support for PsaHashCompute to CryptoAuthLib provider.](https://github.com/parallaxsecond/parsec/pull/317)|**14-Jan-2021** Pull request submitted. Some comments were raised and are being addressed. A new version comes soon.<br>**21-Jan-2021** Pull request merged upstream.|
 |[Parsec PsaGenerateRandom operation implementation for CryptoAuthLib provider.](https://github.com/parallaxsecond/parsec/pull/325)|**22-Jan-2021** Pull request submitted.<br>**27-Jan-2021** Merged.|
 |[Parsec PsaHashCompare operation implementation for CryptoAuthLib provider](https://github.com/parallaxsecond/parsec/pull/333)|**02-Feb-2021** Submitted.<br>**10-Feb-2021** Merged.|
+|[Implementation of PsaGenerateKey and PsaDestroyKey operations](https://github.com/parallaxsecond/parsec/pull/354)|**05-Mar-2021** Submitted.|
