@@ -6,9 +6,9 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 **Merged** is about an operation's implementation being merged upstream.
 | Operation |Planned|In development|Merged| Comments |
 |---|:---:|:---:|:---:|---|
-|PsaImportKey|🚧|:black_square_button:|:black_square_button:||
-|PsaGenerateKey|✅|🚧|:black_square_button:|The number of keys is limited by hardware: at most 16 (less in practice).|
-|PsaDestroyKey|✅|🚧|:black_square_button:||
+|PsaImportKey|✅|🚧|:black_square_button:||
+|PsaGenerateKey|✅|✅|🚧|The number of keys is limited by hardware: at most 16 (less in practice).|
+|PsaDestroyKey|✅|✅|🚧||
 |PsaExportKey|🚧|:black_square_button:|:black_square_button:|It is not possible to export a private asymmetric (ECC) key. A symmetric key can be exported.|
 |PsaExportPublicKey|🚧|:black_square_button:|:black_square_button:||
 |PsaHashCompute|✅|✅|✅|**Only SHA256 is supported by CryptoAuthLib.**|
