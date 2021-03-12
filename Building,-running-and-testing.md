@@ -9,7 +9,10 @@
 ## Unit tests
 `user@host:~/parsec$ cargo test --lib --features cryptoauthlib-provider`
 ## End-to-end tests
-**Prerequisite** At least two consoles (terminals) are needed as well as a built parsec binary (see above)
+**Prerequisites**<br>
+At least two consoles (terminals) are needed.<br>
+The Parsec binaries must be compiled with direct authenticator built-in, e.g. using below command:<br>
+`user@host:~/parsec$ cargo build --features "cryptoauthlib-provider all-authenticators"`
 ### First console: Start parsec
 `user@host:~/parsec$ RUST_LOG=info ./target/debug/parsec -c e2e_tests/provider_cfg/cryptoauthlib/config.toml`
 ### Second console: run tests
