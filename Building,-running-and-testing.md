@@ -33,7 +33,7 @@ Please also note, that as long as there is no good _CryptoAuthentication Library
 ### Integration tests using TPM provider
 `user@host:~/parsec$ docker run -v $(pwd):/tmp/parsec -w /tmp/parsec ghcr.io/parallaxsecond/parsec-service-test-all /tmp/parsec/ci.sh tpm`<br>
 
-### Integration tests using Cypto Trusted Service provider
+### Integration tests using Crypto Trusted Service provider
 `user@host:~/parsec$ docker run -v $(pwd):/tmp/parsec -w /tmp/parsec ghcr.io/parallaxsecond/parsec-service-test-all /tmp/parsec/ci.sh trusted-service`<br>
 
 ### Various tests targeting a Parsec image with all providers included
