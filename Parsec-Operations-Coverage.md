@@ -9,20 +9,20 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaImportKey|✅|🚧|:black_square_button:||
 |PsaGenerateKey|✅|✅|✅|The number of keys is limited by hardware: at most 16 (less in practice).|
 |PsaDestroyKey|✅|✅|✅||
-|PsaExportKey|🚧|:black_square_button:|:black_square_button:|It is not possible to export a private asymmetric (ECC) key. A symmetric key can be exported.|
-|PsaExportPublicKey|🚧|:black_square_button:|:black_square_button:||
+|PsaExportKey|✅|🚧|:black_square_button:|It is not possible to export a private asymmetric (ECC) key. A symmetric key can be exported.|
+|PsaExportPublicKey|✅|🚧|:black_square_button:||
 |PsaHashCompute|✅|✅|✅|**Only SHA256 is supported by CryptoAuthLib.**|
 |PsaHashCompare|✅|✅|✅|See PsaHashCompute for limitations.|
 |PsaMacCompute|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaMacVerify|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaCipherEncrypt|🚧|:black_square_button:|:black_square_button:||
-|PsaCipherDecrypt|🚧|:black_square_button:|:black_square_button:||
+|PsaCipherEncrypt|:black_square_button:|:black_square_button:|:black_square_button:||
+|PsaCipherDecrypt|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaAeadEncrypt|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaAeadDecrypt|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaSignMessage|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaVerifyMessage|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaSignHash|🚧|:black_square_button:|:black_square_button:||
-|PsaVerifyHash|🚧|:black_square_button:|:black_square_button:||
+|PsaSignMessage|🚧|:black_square_button:|:black_square_button:||
+|PsaVerifyMessage|🚧|:black_square_button:|:black_square_button:||
+|PsaSignHash|✅|🚧|:black_square_button:||
+|PsaVerifyHash|✅|🚧|:black_square_button:||
 |PsaAsymmetricEncrypt|:x:|:x:|:x:|There is no support for asymmetric encryption or decryption in ATECC cryptochip. Asymmetric algorithm (ECC only) can be used for anything else (signing, verifying or key agreement), just not for encryption|
 |PsaAsymmetricDecrypt|:x:|:x:|:x:|See PsaAsymmetricEncrypt for limitations.|
 |PsaRawKeyAgreement|:black_square_button:|:black_square_button:|:black_square_button:||
