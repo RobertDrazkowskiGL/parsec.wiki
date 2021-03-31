@@ -12,7 +12,7 @@
 **Prerequisites**<br>
 At least two consoles (terminals) are needed.<br>
 The Parsec binaries must be compiled with direct authenticator built-in, e.g. using below command:<br>
-`user@host:~/parsec$ cargo build --features "cryptoauthlib-provider all-authenticators"`
+`user@host:~/parsec$ cargo build --features=cryptoauthlib-provider,all-authenticators`
 ### First console: Start parsec
 `user@host:~/parsec$ RUST_LOG=info ./target/debug/parsec -c e2e_tests/provider_cfg/cryptoauthlib/config.toml`
 ### Second console: run tests
@@ -35,6 +35,10 @@ Please also note, that as long as there is no good _CryptoAuthentication Library
 
 ### Integration tests using Crypto Trusted Service provider
 `user@host:~/parsec$ docker run -v $(pwd):/tmp/parsec -w /tmp/parsec ghcr.io/parallaxsecond/parsec-service-test-all /tmp/parsec/ci.sh trusted-service`<br>
+
+### Integration tests using CryptoAuthLib provider
+Please note - it is still experimental!<br>
+`user@host:~/parsec$ docker run -v $(pwd):/tmp/parsec -w /tmp/parsec ghcr.io/parallaxsecond/parsec-service-test-all /tmp/parsec/ci.sh --no-stress-test cryptoauthlib`<br>
 
 ### Various tests targeting a Parsec image with all providers included
 `user@host:~/parsec$ docker run -v $(pwd):/tmp/parsec -w /tmp/parsec ghcr.io/parallaxsecond/parsec-service-test-all /tmp/parsec/ci.sh all`<br>
