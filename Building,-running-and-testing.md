@@ -14,10 +14,15 @@ At least two consoles (terminals) are needed.<br>
 The Parsec binaries must be compiled with direct authenticator built-in, e.g. using below command:<br>
 `user@host:~/parsec$ cargo build --features=cryptoauthlib-provider,all-authenticators`
 ### First console: Start parsec
+There are minor differences in command line, depending on backend to be used.
+#### Tests using software backend, i.e. _rust-cryptoauthlib::test-interface_
 `user@host:~/parsec$ RUST_LOG=info ./target/debug/parsec -c e2e_tests/provider_cfg/cryptoauthlib/config.toml`
+#### Tests using a hardware backend - an ATECC608a on i2c bus
+`user@host:~/parsec$ RUST_LOG=info ./target/debug/parsec -c e2e_tests/provider_cfg/cryptoauthlib/config_608a.toml`
 ### Second console: run tests
 `user@host:~/parsec$ cd e2e_tests`<br>
-`user@host:~/parsec/e2e_tests$ cargo test --features cryptoauthlib-provider normal_tests`
+`user@host:~/parsec/e2e_tests$ cargo test --features cryptoauthlib-provider normal_tests -- --test-threads 1`<br>
+The number of test threads is limited, otherwise tests requirements quickly exhaust the number of available slots.
 ## Integration tests run by github CI
 Please note - all below tests must pass to make merging a pull request possible.<br>
 Hint - these tests are run in their containers and take a lot of time and consume a lot of disk space as well.<br>
