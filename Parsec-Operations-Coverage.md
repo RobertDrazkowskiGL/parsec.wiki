@@ -19,8 +19,8 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaCipherDecrypt|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaAeadEncrypt|:black_square_button:|:black_square_button:|:black_square_button:||
 |PsaAeadDecrypt|:black_square_button:|:black_square_button:|:black_square_button:||
-|PsaSignMessage|✅|🚧|:black_square_button:||
-|PsaVerifyMessage|✅|🚧|:black_square_button:||
+|PsaSignMessage|✅|✅|🚧|See PsaSignHash for limitations.|
+|PsaVerifyMessage|✅|✅|🚧|See PsaSignHash for limitations.|
 |PsaSignHash|✅|✅|✅|Only ECDSA signature with SHA256 hashing is supported by ATECC|
 |PsaVerifyHash|✅|✅|✅|See PsaSignHash for limitations.|
 |PsaAsymmetricEncrypt|:x:|:x:|:x:|There is no support for asymmetric encryption or decryption in ATECC cryptochip. Asymmetric algorithm (ECC only) can be used for anything else (signing, verifying or key agreement), just not for encryption|
