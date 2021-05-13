@@ -27,7 +27,7 @@ The number of test threads is limited, otherwise tests requirements quickly exha
 Please note - all below tests must pass to make merging a pull request possible.<br>
 Hint - these tests are run in their containers and take a lot of time and consume a lot of disk space as well.<br>
 Check using `df` if there is enough disk space (around 10GB) **before** every test.<br>
-If not `docker container ls -al` together with `docker rm` can help.<br>
+If not `docker container ls -al` together with `docker container rm` can help.<br>
 Please also note, that as long as there is no good _CryptoAuthentication Library_ in-software emulator, running end-to-end tests of a cryptoauthlib-provider is difficult in github CI.<br>
 And finally - github CI tests are setup here: _[parsec/.github/workflows/ci.yml](https://github.com/parallaxsecond/parsec/blob/main/.github/workflows/ci.yml)_ - please refer to this file if an unexpected occurs.
 ### Integration tests using Mbed Crypto provider
