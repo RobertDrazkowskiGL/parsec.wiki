@@ -10,7 +10,7 @@ Please find below table with service API coverage for `cryptoauthlib-provider`.<
 |PsaGenerateKey|✅|✅|✅|The number of keys is limited by hardware: at most 16 (less in practice).|
 |PsaDestroyKey|✅|✅|✅||
 |PsaExportKey|✅|🚧|:black_square_button:|It is not possible to export a private asymmetric (ECC) key. A symmetric key can be exported.|
-|PsaExportPublicKey|✅|🚧|:black_square_button:||
+|PsaExportPublicKey|✅|✅|🚧||
 |PsaHashCompute|✅|✅|✅|**Only SHA256 is supported by CryptoAuthLib.**|
 |PsaHashCompare|✅|✅|✅|See PsaHashCompute for limitations.|
 |PsaMacCompute|:black_square_button:|:black_square_button:|:black_square_button:||
