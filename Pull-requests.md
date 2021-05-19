@@ -9,3 +9,4 @@
 |[PSA_IMPORT_KEY introduction](https://github.com/parallaxsecond/parsec/pull/399)|**20-Apr-2021** Submitted.<br>**04-May-2021** Merged.|
 |[CryptoAuthentication Library provider - support for PsaSignHash and PsaVerifyHash operations](https://github.com/parallaxsecond/parsec/pull/413)|**05-May-2021** Submitted.<br>**12-May-2021** Merged.|
 |[[CryptoAuthLib provider] Support for psa_sign_message and psa_verify_message.](https://github.com/parallaxsecond/parsec/pull/425)|**13-May-2021** Submitted.<br>**18-May-2021** Merged.|
+|[[CryptoAuthLib provider] Implementation of psa_export_public_key operation.](https://github.com/parallaxsecond/parsec/pull/431)|**19-May-2021** Submitted.|
