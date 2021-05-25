@@ -21,8 +21,9 @@ There are minor differences in command line, depending on backend to be used.
 `user@host:~/parsec$ RUST_LOG=info ./target/debug/parsec -c e2e_tests/provider_cfg/cryptoauthlib/config_608a.toml`
 ### Second console: run tests
 `user@host:~/parsec$ cd e2e_tests`<br>
-`user@host:~/parsec/e2e_tests$ cargo test --features cryptoauthlib-provider normal_tests -- --test-threads 1`<br>
-The number of test threads is limited, otherwise tests requirements quickly exhaust the number of available slots.
+`user@host:~/parsec/e2e_tests$ PARSEC_SERVICE_ENDPOINT="unix:/tmp/parsec.sock" cargo test --features cryptoauthlib-provider normal_tests -- --test-threads 1`<br>
+The number of test threads is limited, otherwise tests requirements quickly exhaust the number of available slots.<br>
+The location of parsec service socket file `PARSEC_SERVICE_ENDPOINT` must be the same as the one defined in `config.toml`, section `listener`, field `socket_path`.
 ## Integration tests run by github CI
 Please note - all below tests must pass to make merging a pull request possible.<br>
 Hint - these tests are run in their containers and take a lot of time and consume a lot of disk space as well.<br>
