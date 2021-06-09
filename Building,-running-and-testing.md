@@ -24,7 +24,8 @@ There are minor differences in command line, depending on backend to be used.
 `user@host:~/parsec/e2e_tests$ PARSEC_SERVICE_ENDPOINT="unix:/tmp/parsec.sock" cargo test --features cryptoauthlib-provider normal_tests -- --test-threads 1`<br>
 The number of test threads is limited, otherwise tests requirements quickly exhaust the number of available slots.<br>
 The location of parsec service socket file `PARSEC_SERVICE_ENDPOINT` must be the same as the one defined in `config.toml`, section `listener`, field `socket_path`.<br><br>
-To see the logs add 'nocapture option<br>
+
+To see the logs add 'nocapture' option<br>
 `PARSEC_SERVICE_ENDPOINT="unix:/tmp/parsec.sock" cargo test --features cryptoauthlib-provider export_ecc_private_key_not_possible -- --nocapture -- --test-threads 1`
 ## Integration tests run by github CI
 Please note - all below tests must pass to make merging a pull request possible.<br>
