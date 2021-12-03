@@ -4,6 +4,7 @@
 `user@host:~/parsec$ cargo fmt --all -- --check`
 ## Checking lints
 `user@host:~/parsec$ cargo clippy --all-targets --features cryptoauthlib-provider -- -D clippy::all -D clippy::cargo`
+`user@host:~/parsec$ cargo clippy --all-targets --features=cryptoauthlib-provider --manifest-path e2e_tests/Cargo.toml -- -D clippy::all -D clippy::cargo`
 ## Doc tests
 `user@host:~/parsec$ cargo test --doc --features cryptoauthlib-provider`
 ## Unit tests
