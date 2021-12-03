@@ -2,6 +2,7 @@
 `user@host:~/parsec$ cargo build --features cryptoauthlib-provider`
 ## Checking code formatting
 `user@host:~/parsec$ cargo fmt --all -- --check`
+`user@host:~/parsec$ cargo fmt --all --manifest-path e2e_tests/Cargo.toml -- --check`
 ## Checking lints
 `user@host:~/parsec$ cargo clippy --all-targets --features cryptoauthlib-provider -- -D clippy::all -D clippy::cargo`
 `user@host:~/parsec$ cargo clippy --all-targets --features=cryptoauthlib-provider --manifest-path e2e_tests/Cargo.toml -- -D clippy::all -D clippy::cargo`
