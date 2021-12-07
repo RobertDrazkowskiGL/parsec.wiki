@@ -13,10 +13,13 @@
 At least two consoles (terminals) are needed.<br>
 The Parsec binaries must be compiled with direct authenticator built-in, e.g. using below command:<br>
 `user@host:~/parsec$ cargo build --features=cryptoauthlib-provider,all-authenticators`
+
 **Check formatting**<br>
 `user@host:~/parsec$ cargo fmt --all --manifest-path e2e_tests/Cargo.toml -- --check`
+
 **Check lints**<br>
 `user@host:~/parsec$ cargo clippy --all-targets --features=cryptoauthlib-provider --manifest-path e2e_tests/Cargo.toml -- -D clippy::all -D clippy::cargo`
+
 ### First console: Start parsec
 There are minor differences in command line, depending on backend to be used.
 #### Tests using software backend, i.e. _rust-cryptoauthlib::test-interface_
